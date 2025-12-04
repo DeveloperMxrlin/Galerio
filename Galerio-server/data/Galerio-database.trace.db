@@ -1,0 +1,44 @@
+2025-11-25 19:16:35.975440+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; erwartet "identifier"
+Syntax error in SQL statement "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; expected "identifier"; SQL statement:
+create table user (username varchar(255) not null, password varchar(255), primary key (username)) [42001-240]
+2025-11-25 19:16:36.002108+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; erwartet "identifier"
+Syntax error in SQL statement "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; expected "identifier"; SQL statement:
+alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references user [42001-240]
+2025-11-25 19:18:18.330748+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; erwartet "identifier"
+Syntax error in SQL statement "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; expected "identifier"; SQL statement:
+create table user (username varchar(255) not null, password varchar(255), primary key (username)) [42001-240]
+2025-11-25 19:18:18.347638+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; erwartet "identifier"
+Syntax error in SQL statement "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; expected "identifier"; SQL statement:
+alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references user [42001-240]
+2025-11-25 19:19:05.197009+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; erwartet "identifier"
+Syntax error in SQL statement "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; expected "identifier"; SQL statement:
+create table user (username varchar(255) not null, password varchar(255), primary key (username)) [42001-240]
+2025-11-25 19:19:05.212634+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; erwartet "identifier"
+Syntax error in SQL statement "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; expected "identifier"; SQL statement:
+alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references user [42001-240]
+2025-11-25 19:20:46.381118+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; erwartet "identifier"
+Syntax error in SQL statement "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; expected "identifier"; SQL statement:
+create table user (username varchar(255) not null, password varchar(255), primary key (username)) [42001-240]
+2025-11-25 19:20:46.397519+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; erwartet "identifier"
+Syntax error in SQL statement "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; expected "identifier"; SQL statement:
+alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references user [42001-240]
+2025-11-25 19:21:58.124781+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; erwartet "identifier"
+Syntax error in SQL statement "create table [*]user (username varchar(255) not null, password varchar(255), primary key (username))"; expected "identifier"; SQL statement:
+create table user (username varchar(255) not null, password varchar(255), primary key (username)) [42001-240]
+2025-11-25 19:21:58.140543+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; erwartet "identifier"
+Syntax error in SQL statement "alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references [*]user"; expected "identifier"; SQL statement:
+alter table if exists user_roles add constraint FKo2j0svxgcf9yhw4j1iboj61yq foreign key (username) references user [42001-240]
+2025-11-25 19:21:59.105828+01:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax Fehler in SQL Befehl "select count(*) from [*]user u1_0"; erwartet "identifier"
+Syntax error in SQL statement "select count(*) from [*]user u1_0"; expected "identifier"; SQL statement:
+select count(*) from user u1_0 [42001-240]
